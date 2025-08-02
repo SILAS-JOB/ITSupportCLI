@@ -1,0 +1,15 @@
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/ITSupportApp
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/ITSupportApp.deps.json
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/ITSupportApp.runtimeconfig.json
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/ITSupportApp.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/ITSupportApp.pdb
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.AssemblyInfoInputs.cache
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.AssemblyInfo.cs
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.csproj.CoreCompileInputs.cache
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.sourcelink.json
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/refint/ITSupportApp.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.pdb
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.genruntimeconfig.cache
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ref/ITSupportApp.dll

@@ -48,6 +48,10 @@
             "Spectre.Console": {
               "target": "Package",
               "version": "[0.50.1-preview.0.22, )"
+            },
+            "System.Management": {
+              "target": "Package",
+              "version": "[10.0.0-preview.6.25358.103, )"
             }
           },
           "imports": [

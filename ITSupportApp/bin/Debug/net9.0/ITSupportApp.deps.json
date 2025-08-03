@@ -7,8 +7,47 @@
   "targets": {
     ".NETCoreApp,Version=v9.0": {
       "ITSupportApp/1.0.0": {
+        "dependencies": {
+          "Spectre.Console": "0.50.1-preview.0.22",
+          "System.Management": "10.0.0-preview.6.25358.103"
+        },
         "runtime": {
           "ITSupportApp.dll": {}
+        }
+      },
+      "Spectre.Console/0.50.1-preview.0.22": {
+        "runtime": {
+          "lib/net9.0/Spectre.Console.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.50.1.0"
+          }
+        }
+      },
+      "System.CodeDom/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net9.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Management/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "System.CodeDom": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/System.Management.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
         }
       }
     }
@@ -18,6 +57,27 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "Spectre.Console/0.50.1-preview.0.22": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XJMt0YhWGiqLekgG93HIEqHMPfMGZZj7cPgUPSsi3DsdZcc3oQGvGR6q2VAcdOCNQ81h4Q5IAbSxarTPczZP9Q==",
+      "path": "spectre.console/0.50.1-preview.0.22",
+      "hashPath": "spectre.console.0.50.1-preview.0.22.nupkg.sha512"
+    },
+    "System.CodeDom/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rhhx7l/yOyOfIjRsvApJLWg0R5dYPG617+iJGek6TPBArOLE3+n6kFIEHyr0MmhkfIeMBIVv9ye8Y4EaY8Q9qA==",
+      "path": "system.codedom/10.0.0-preview.6.25358.103",
+      "hashPath": "system.codedom.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Management/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Rj4DCs5QYDqssXHGLd+Faiymt1YCVwVTyDutIu/+ap+xLatSqdMVEvQIy5jrswekJBj8p43n+71nIVA5b4KxSw==",
+      "path": "system.management/10.0.0-preview.6.25358.103",
+      "hashPath": "system.management.10.0.0-preview.6.25358.103.nupkg.sha512"
     }
   }
 }

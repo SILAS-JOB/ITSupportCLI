@@ -13,3 +13,9 @@
 /home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.pdb
 /home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.genruntimeconfig.cache
 /home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ref/ITSupportApp.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/Spectre.Console.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSupportApp.csproj.AssemblyReference.cache
+/home/silas/Projetos/ITSupport/ITSupportApp/obj/Debug/net9.0/ITSuppor.4EE89530.Up2Date
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/System.CodeDom.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/System.Management.dll
+/home/silas/Projetos/ITSupport/ITSupportApp/bin/Debug/net9.0/runtimes/win/lib/net9.0/System.Management.dll

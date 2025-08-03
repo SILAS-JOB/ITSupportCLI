@@ -14,6 +14,47 @@
             "related": ".xml"
           }
         }
+      },
+      "System.CodeDom/10.0.0-preview.6.25358.103": {
+        "type": "package",
+        "compile": {
+          "lib/net9.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "System.Management/10.0.0-preview.6.25358.103": {
+        "type": "package",
+        "dependencies": {
+          "System.CodeDom": "10.0.0-preview.6.25358.103"
+        },
+        "compile": {
+          "lib/net9.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Management.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
       }
     }
   },
@@ -36,11 +77,73 @@
         "spectre.console.0.50.1-preview.0.22.nupkg.sha512",
         "spectre.console.nuspec"
       ]
+    },
+    "System.CodeDom/10.0.0-preview.6.25358.103": {
+      "sha512": "rhhx7l/yOyOfIjRsvApJLWg0R5dYPG617+iJGek6TPBArOLE3+n6kFIEHyr0MmhkfIeMBIVv9ye8Y4EaY8Q9qA==",
+      "type": "package",
+      "path": "system.codedom/10.0.0-preview.6.25358.103",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.CodeDom.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.CodeDom.targets",
+        "lib/net10.0/System.CodeDom.dll",
+        "lib/net10.0/System.CodeDom.xml",
+        "lib/net462/System.CodeDom.dll",
+        "lib/net462/System.CodeDom.xml",
+        "lib/net8.0/System.CodeDom.dll",
+        "lib/net8.0/System.CodeDom.xml",
+        "lib/net9.0/System.CodeDom.dll",
+        "lib/net9.0/System.CodeDom.xml",
+        "lib/netstandard2.0/System.CodeDom.dll",
+        "lib/netstandard2.0/System.CodeDom.xml",
+        "system.codedom.10.0.0-preview.6.25358.103.nupkg.sha512",
+        "system.codedom.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Management/10.0.0-preview.6.25358.103": {
+      "sha512": "Rj4DCs5QYDqssXHGLd+Faiymt1YCVwVTyDutIu/+ap+xLatSqdMVEvQIy5jrswekJBj8p43n+71nIVA5b4KxSw==",
+      "type": "package",
+      "path": "system.management/10.0.0-preview.6.25358.103",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Management.targets",
+        "lib/net10.0/System.Management.dll",
+        "lib/net10.0/System.Management.xml",
+        "lib/net462/_._",
+        "lib/net8.0/System.Management.dll",
+        "lib/net8.0/System.Management.xml",
+        "lib/net9.0/System.Management.dll",
+        "lib/net9.0/System.Management.xml",
+        "lib/netstandard2.0/System.Management.dll",
+        "lib/netstandard2.0/System.Management.xml",
+        "runtimes/win/lib/net10.0/System.Management.dll",
+        "runtimes/win/lib/net10.0/System.Management.xml",
+        "runtimes/win/lib/net8.0/System.Management.dll",
+        "runtimes/win/lib/net8.0/System.Management.xml",
+        "runtimes/win/lib/net9.0/System.Management.dll",
+        "runtimes/win/lib/net9.0/System.Management.xml",
+        "system.management.10.0.0-preview.6.25358.103.nupkg.sha512",
+        "system.management.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
-      "Spectre.Console >= 0.50.1-preview.0.22"
+      "Spectre.Console >= 0.50.1-preview.0.22",
+      "System.Management >= 10.0.0-preview.6.25358.103"
     ]
   },
   "packageFolders": {
@@ -90,6 +193,10 @@
           "Spectre.Console": {
             "target": "Package",
             "version": "[0.50.1-preview.0.22, )"
+          },
+          "System.Management": {
+            "target": "Package",
+            "version": "[10.0.0-preview.6.25358.103, )"
           }
         },
         "imports": [

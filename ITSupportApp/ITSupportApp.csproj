@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console" Version="0.50.1-preview.0.22" />
+    <PackageReference Include="System.Management" Version="10.0.0-preview.6.25358.103" />
   </ItemGroup>
 
 </Project>
